@@ -1,0 +1,5 @@
+* text=auto eol=lf
+*.pdf binary
+*.docx binary
+*.png binary
+manuscript.md -text whitespace=cr-at-eol

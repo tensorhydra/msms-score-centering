@@ -1,0 +1,17 @@
+cache/
+.venv/
+__pycache__/
+tmp/
+output/
+*.partial
+!results/*.csv
+*.safetensors
+*.parquet
+*.npz
+*.npy
+*.pt
+*.ckpt
+*.gz
+*.zip
+.env*
+*.log
