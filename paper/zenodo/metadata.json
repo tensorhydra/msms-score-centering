@@ -1,0 +1,72 @@
+{
+  "access": {
+    "record": "public",
+    "files": "public"
+  },
+  "files": {
+    "enabled": true
+  },
+  "metadata": {
+    "title": "Shared score offsets obscure isomer discrimination in neural MS/MS retrieval",
+    "resource_type": {
+      "id": "publication-preprint"
+    },
+    "creators": [
+      {
+        "person_or_org": {
+          "type": "organizational",
+          "name": "tensorhydra"
+        }
+      }
+    ],
+    "publication_date": "2026-12-27",
+    "version": "2",
+    "publisher": "Zenodo",
+    "description": "<p><strong>Background</strong></p><p>A molecular retrieval model can respond to a change in a tandem mass spectrum and still rank the same structure first. We queried each member of a same-formula candidate pair with its own spectrum to distinguish these two behaviors.</p><p><strong>Results</strong></p><p>On 4,096 timsTOF pairs and 2,474 Orbitrap pairs held out by formula, a fingerprint network chose the same structure twice in 90.2% and 96.3% of cases. Joint assignment was correct in 70.1% and 59.9%. Subtracting the mean candidate score on 16 other spectra raised single-query accuracy by 9.52 and 5.58 percentage points. Pooled backgrounds performed similarly. Both pretrained systems scored all 6,570 pairs. After screening for training overlap, MIST gained 3.48 and 2.28 points. ICEBERG exceeded 95% raw accuracy and changed by −0.07 and +0.04 points.</p><p>Two smaller public panels showed no clear gain at 24 epochs. In a post hoc comparison at 768 updates, gains were 5.27 and 4.20 points. On 2,004 selected MassSpecGym test queries with larger lists, mean reciprocal rank rose from 0.0847 to 0.0955. The top-1 change remained uncertain.</p><p><strong>Contribution</strong></p><p>The paired design quantifies how often a model orders spectra correctly while missing an individual decision. It controls training exposure and tests a shared threshold across fingerprint prediction and spectrum simulation.</p><p><strong>Conclusions</strong></p><p>Report joint assignment alongside ordinary accuracy. Evaluate the scoring rule on the intended data before adopting any offset.</p><p>This is version 2 of an unreviewed preprint by tensorhydra. The <a href=\"https://github.com/tensorhydra/msms-score-centering\">study repository</a> contains code, aggregate results and reproduction instructions. The <a href=\"https://github.com/tensorhydra/msms-score-centering/releases/tag/v2.0.0\">version 2 release</a> provides the trained checkpoints.</p><p>Correspondence may be addressed to tensorhydra@proton.me. OpenAI Codex assisted with study design, programming, model evaluation, statistical analysis, literature searches, writing and figure preparation.</p>",
+    "rights": [
+      {
+        "id": "cc-by-4.0"
+      }
+    ],
+    "languages": [
+      {
+        "id": "eng"
+      }
+    ],
+    "subjects": [
+      {
+        "subject": "Tandem mass spectrometry"
+      },
+      {
+        "subject": "Isomer identification"
+      },
+      {
+        "subject": "Molecular fingerprints"
+      },
+      {
+        "subject": "Molecular retrieval"
+      },
+      {
+        "subject": "Score centering"
+      },
+      {
+        "subject": "MIST"
+      },
+      {
+        "subject": "ICEBERG"
+      }
+    ],
+    "related_identifiers": [
+      {
+        "identifier": "https://github.com/tensorhydra/msms-score-centering",
+        "scheme": "url",
+        "relation_type": {
+          "id": "issupplementedby"
+        },
+        "resource_type": {
+          "id": "software"
+        }
+      }
+    ]
+  }
+}

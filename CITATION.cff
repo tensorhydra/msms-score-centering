@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the version 2 preprint when using this research."
+title: "MS/MS score centering"
+type: software
+authors:
+  - name: "tensorhydra"
+version: "2.0.0"
+date-released: "2026-12-27"
+repository-code: "https://github.com/tensorhydra/msms-score-centering"
+preferred-citation:
+  type: unpublished
+  title: "Shared score offsets obscure isomer discrimination in neural MS/MS retrieval"
+  authors:
+    - name: "tensorhydra"
+  year: 2026
+  version: "2"
+  publisher:
+    name: "Zenodo"
+  doi: "10.5281/zenodo.25687163"
+  url: "https://zenodo.org/records/25687163"
+  notes: "Preprint. This work has not undergone peer review."

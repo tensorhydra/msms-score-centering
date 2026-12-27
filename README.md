@@ -1,6 +1,14 @@
 # Shared score offsets obscure isomer discrimination in neural MS/MS retrieval
 
-**tensorhydra** · [Preprint v2 (PDF)](paper/spectrum-centering.pdf) · [Word](paper/spectrum-centering.docx) · [Markdown](manuscript.md) · [Model guide](models/README.md) · [Checkpoints](https://github.com/tensorhydra/msms-score-centering/releases/tag/v2.0.0)
+**tensorhydra** · [Zenodo preprint](https://doi.org/10.5281/zenodo.25687163) · [PDF](paper/zenodo/tensorhydra-msms-score-centering-v2.pdf) · [Word](paper/spectrum-centering.docx) · [Markdown](manuscript.md) · [Model guide](models/README.md) · [Checkpoints](https://github.com/tensorhydra/msms-score-centering/releases/tag/v2.0.0)
+
+## Cite the preprint
+
+tensorhydra (2026). *Shared score offsets obscure isomer discrimination in neural MS/MS retrieval* (Version 2) [Preprint]. Zenodo. [https://doi.org/10.5281/zenodo.25687163](https://doi.org/10.5281/zenodo.25687163)
+
+The [Zenodo record](https://zenodo.org/records/25687163) distributes the paper under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This license applies to the preprint PDF only. The [archive guide](ARCHIVE.md) lists the paper, software, model files and external inputs.
+
+## Study overview
 
 Can a model distinguish two isomers even when it ranks the same structure first for both spectra? We test each candidate against its own measured spectrum and compare the winner with the direction of the score change. The table shows how subtracting a background score affected a fingerprint network on formulas held out of training.
 
